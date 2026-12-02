@@ -3,7 +3,9 @@
 **Data Analyst based in Kenya.** I work with data from banking, construction and survey research, and turn it into models, dashboards and clear recommendations.
 
 - 🎓 BSc Applied Statistics with IT · Google Data Analytics Professional Certificate
-- 📝 Co-author of two peer-reviewed papers (methodology and data analysis)
+- 📝 Co-author of two peer-reviewed papers (methodology and data analysis):
+  - [*Factors Affecting the Physical and Functional Performance of Buildings in Kenya*](https://doi.org/10.62049/jkncu.v4i1.72), Journal of the Kenya National Commission for UNESCO, 4(1), 2024
+  - [*Factors Influencing Successful Implementation of ICT Systems for Enhancement of Regulatory Performance of the National Construction Authority*](https://doi.org/10.61426/sjbcm.v11i1.2595), The Strategic Journal of Business & Change Management, 11(1), 2024
 - 📫 matibkimathi@gmail.com
 
 ### ⭐ Featured projects
